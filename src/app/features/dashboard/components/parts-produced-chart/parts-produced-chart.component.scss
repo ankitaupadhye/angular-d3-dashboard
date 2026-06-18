@@ -1,0 +1,49 @@
+.chart-card {
+  position: relative;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  @media (max-width: 768px) {
+    width: 275px;
+    text-align: center;
+  }
+  h2 {
+    margin-bottom: 16px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+  }
+  .chart-container {
+    position: relative;
+    width: 100%;
+  }
+}
+:host {
+  ::ng-deep {
+    .grid {
+      line {
+        stroke: #e5e7eb;
+        stroke-opacity: 1;
+      }
+      path {
+        display: none;
+      }
+    }
+    .chart-tooltip {
+      position: absolute;
+      background: #111827;
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      pointer-events: none;
+      white-space: nowrap;
+      z-index: 1000;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+  }
+}

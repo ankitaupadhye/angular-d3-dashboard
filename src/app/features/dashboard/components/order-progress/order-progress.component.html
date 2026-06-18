@@ -1,0 +1,23 @@
+<div class="order-card">
+  <h2>Order Progress</h2>
+
+  <div class="row">
+    <span> Target </span>
+
+    <strong>
+      {{ target }}
+    </strong>
+  </div>
+
+  <div class="row">
+    <span> Produced </span>
+
+    <strong>
+      {{ produced }}
+    </strong>
+  </div>
+
+  <div class="progress-container">
+    <div class="progress-bar" [style.width.%]="progress">{{ progress }}%</div>
+  </div>
+</div>

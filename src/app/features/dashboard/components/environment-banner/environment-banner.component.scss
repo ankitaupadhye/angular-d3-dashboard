@@ -1,0 +1,25 @@
+.environment-banner {
+  color: #fff;
+
+  font-weight: bold;
+
+  text-align: center;
+
+  padding: 16px;
+
+  font-size: 20px;
+
+  letter-spacing: 1px;
+
+  width: 500px;
+
+  margin: 0 auto;
+
+  margin-bottom: 28px;
+
+  @media (max-width: 768px) {
+    width: 100%;
+
+    padding: 16px 0;
+  }
+}

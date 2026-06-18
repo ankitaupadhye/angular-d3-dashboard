@@ -1,0 +1,7 @@
+<div
+  *ngIf="config$ | async as config"
+  class="environment-banner"
+  [style.background]="config.environmentColour"
+>
+  {{ config.environmentName }}
+</div>

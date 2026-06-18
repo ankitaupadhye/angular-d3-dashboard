@@ -1,0 +1,48 @@
+<ng-container *ngIf="state$ | async as state">
+  <app-environment-banner> </app-environment-banner>
+
+  <app-error-banner [message]="state.errorMessage"> </app-error-banner>
+
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Manufacturing Dashboard</h1>
+
+      <p>Real-time production monitoring and analytics</p>
+    </div>
+  </div>
+
+  <app-device-selector> </app-device-selector>
+
+  <app-loading-spinner *ngIf="state.isLoading"> </app-loading-spinner>
+
+  <div class="empty-state" *ngIf="!state.selectedDevice && !state.isLoading">
+    <div class="empty-state-card">
+      <div class="empty-icon">🏭</div>
+
+      <h2>No Device Selected</h2>
+
+      <p>
+        Select a production device from the dropdown above to begin real-time
+        monitoring and analytics.
+      </p>
+
+      <div class="waiting-status">
+        <span class="pulse-dot"> </span>
+
+        Waiting for device connection...
+      </div>
+    </div>
+  </div>
+
+  <div class="dashboard-grid" *ngIf="state.selectedDevice && !state.isLoading">
+    <app-machine-status> </app-machine-status>
+
+    <app-order-progress> </app-order-progress>
+
+    <app-ppm-chart> </app-ppm-chart>
+
+    <app-parts-produced-chart> </app-parts-produced-chart>
+
+    <app-interrupts-table> </app-interrupts-table>
+  </div>
+</ng-container>

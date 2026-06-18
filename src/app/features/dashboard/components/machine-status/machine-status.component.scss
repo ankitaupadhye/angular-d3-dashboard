@@ -1,0 +1,65 @@
+.status-card {
+  border-radius: 12px;
+
+  padding: 32px;
+
+  min-height: 180px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background: #fff;
+
+  color: #000;
+
+  transition: all 0.3s ease;
+
+  @media (max-width: 768px) {
+    width: 245px;
+
+    display: block;
+
+    text-align: center;
+
+    min-height: 130px;
+  }
+
+  .status-value {
+    font-size: 32px;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+  }
+
+  &.running {
+    background: #2e7d32;
+
+    color: #fff;
+  }
+
+  &.stopped {
+    background: #c62828;
+
+    color: #fff;
+  }
+
+  &.maintenance {
+    background: #ef6c00;
+
+    color: #fff;
+  }
+
+  &.waiting {
+    background: #f9fafb;
+
+    color: #6b7280;
+
+    border: 1px solid #e5e7eb;
+  }
+}

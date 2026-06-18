@@ -1,0 +1,11 @@
+<div class="device-selector">
+  <label for="device"> Device </label>
+
+  <select id="device" (change)="onDeviceChange($event)">
+    <option value="">Select Device</option>
+
+    <option *ngFor="let device of devices" [value]="device">
+      {{ device }}
+    </option>
+  </select>
+</div>

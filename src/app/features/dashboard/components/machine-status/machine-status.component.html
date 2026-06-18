@@ -1,0 +1,7 @@
+<div class="status-card" [ngClass]="(state$ | async)?.currentEvent?.status">
+  <h2>Machine Status</h2>
+
+  <div class="status-value">
+    {{ (state$ | async)?.currentEvent?.status || "WAITING" }}
+  </div>
+</div>

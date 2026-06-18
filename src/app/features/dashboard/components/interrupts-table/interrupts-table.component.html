@@ -1,0 +1,32 @@
+<div class="card">
+  <h2>Latest Production Interruptions</h2>
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Status</th>
+
+          <th>Device</th>
+
+          <th>Timestamp</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let item of interruptions">
+          <td>
+            {{ item.status }}
+          </td>
+
+          <td>
+            {{ item.deviceId }}
+          </td>
+
+          <td>
+            {{ item.timestamp | date: "medium" }}
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
